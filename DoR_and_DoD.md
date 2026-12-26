@@ -2,8 +2,8 @@
 
 # 1. Student
 
-## Stakeholders
-# 1. Student
+## Stakeholder
+1. Student
 
 # User Stories
 As a student, I want to search for a book, online so that I can find the book I need.
@@ -23,7 +23,7 @@ As a student, I want to search for a book, online so that I can find the book I 
 
 # 2. Librarian
 
-## Stakeholders
+## Stakeholder
 1. Librarian
 
 ## User Stories
@@ -44,7 +44,7 @@ As a librarian, I want to manage book records, issue books and accept returned b
 
 # 3. Admin
 
-## Stakeholders
+## Stakeholder
 1. Admin
 
 ## User Stories
